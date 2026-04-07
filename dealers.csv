@@ -1,0 +1,26 @@
+Dealer ID,Dealer Name,City,State or Region,Country,Continent,Dealer Size
+DLR001,AutoPrime Jakarta,Jakarta,DKI Jakarta,Indonesia,Asia,Large
+DLR002,Mitra Motor Surabaya,Surabaya,East Java,Indonesia,Asia,Large
+DLR003,Surya Mobil Bandung,Bandung,West Java,Indonesia,Asia,Medium
+DLR004,Delta Auto Medan,Medan,North Sumatra,Indonesia,Asia,Medium
+DLR005,Nusantara Cars Bali,Denpasar,Bali,Indonesia,Asia,Medium
+DLR006,Kencana Motor Semarang,Semarang,Central Java,Indonesia,Asia,Small
+DLR007,Prima Auto Makassar,Makassar,South Sulawesi,Indonesia,Asia,Small
+DLR008,Jaya Motor Yogyakarta,Yogyakarta,Special Region of Yogyakarta,Indonesia,Asia,Small
+DLR009,Bangkok Cars Co.,Bangkok,Bangkok,Thailand,Asia,Large
+DLR010,Siam Auto Group,Chiang Mai,Chiang Mai,Thailand,Asia,Medium
+DLR011,KL Motor Sdn Bhd,Kuala Lumpur,Kuala Lumpur,Malaysia,Asia,Large
+DLR012,Penang Auto Centre,Penang,Penang,Malaysia,Asia,Medium
+DLR013,SG Auto Pte Ltd,Singapore,Singapore,Singapore,Asia,Large
+DLR014,Manila Motorworld,Manila,Metro Manila,Philippines,Asia,Large
+DLR015,Cebu Car Hub,Cebu,Central Visayas,Philippines,Asia,Medium
+DLR016,AutoHaus Berlin,Berlin,Berlin,Germany,Europe,Large
+DLR017,Paris Motors,Paris,Île-de-France,France,Europe,Large
+DLR018,London Car Group,London,England,United Kingdom,Europe,Large
+DLR019,Amsterdam Auto,Amsterdam,North Holland,Netherlands,Europe,Medium
+DLR020,Roma Veicoli,Rome,Lazio,Italy,Europe,Medium
+DLR021,LA Premium Motors,Los Angeles,California,United States,North America,Large
+DLR022,NYC Auto Group,New York,New York,United States,North America,Large
+DLR023,Texas Car Center,Houston,Texas,United States,North America,Large
+DLR024,Toronto Motor Inc,Toronto,Ontario,Canada,North America,Medium
+DLR025,Dubai Motor City,Dubai,Dubai,UAE,Middle East,Large
